@@ -1,0 +1,351 @@
+/* ベース設定 */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Noto Sans JP", system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+  color: #3b2b26;
+  background: radial-gradient(circle at top, #ffe8c2 0, #ffe0b5 30%, #ffe7cf 70%, #fff6ea 100%);
+}
+
+/* 1ページっぽく中央に寄せるためのラッパー */
+.page-wrap {
+  min-height: 100vh;
+}
+
+/* 共通レイアウト */
+.section,
+.hero {
+  padding: 64px 16px;
+}
+
+.section-inner,
+.hero-inner {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+/* Heroセクション */
+.hero {
+  padding-top: 80px;
+  padding-bottom: 72px;
+  text-align: center;
+}
+
+.hero-icon {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  margin: 0 auto 16px;
+  background: #ffe8d4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 14px 40px rgba(159, 92, 30, 0.18);
+}
+
+.hero-icon-text {
+  font-size: 40px;
+  font-weight: 700;
+  color: #bf6b2c;
+}
+
+.hero-label {
+  display: inline-block;
+  padding: 4px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  letter-spacing: 0.05em;
+  background: rgba(255, 255, 255, 0.85);
+  margin-bottom: 12px;
+}
+
+.hero-title {
+  font-size: clamp(26px, 4vw, 32px);
+  margin: 8px 0 16px;
+  line-height: 1.5;
+}
+
+.hero-sub {
+  font-size: 14px;
+  line-height: 1.9;
+  max-width: 520px;
+  margin: 0 auto 28px;
+}
+
+/* ボタン */
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 20px;
+  border-radius: 999px;
+  font-size: 14px;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+  white-space: nowrap;
+}
+
+.btn.primary {
+  background: linear-gradient(135deg, #ffaf6a, #ff8d6b);
+  color: #fff;
+  box-shadow: 0 12px 30px rgba(197, 108, 40, 0.4);
+}
+
+.btn.ghost {
+  background: rgba(255, 255, 255, 0.9);
+  color: #bf6b2c;
+  border: 1px solid rgba(191, 107, 44, 0.3);
+}
+
+.btn.secondary {
+  background: #ffffff;
+  color: #b15c28;
+  border: 1px solid rgba(177, 92, 40, 0.3);
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(197, 108, 40, 0.3);
+}
+
+/* セクション共通 */
+.section {
+  background: transparent;
+}
+
+.section-alt {
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(6px);
+}
+
+.section-title {
+  text-align: center;
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.section-lead {
+  text-align: center;
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 24px;
+}
+
+.section-text {
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 16px;
+}
+
+.inline-highlight {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 2px 6px;
+  border-radius: 999px;
+}
+
+/* About */
+.about-list {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* Works */
+.work-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.work-card {
+  padding: 20px 18px 22px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 14px 40px rgba(150, 88, 38, 0.18);
+}
+
+.work-title {
+  font-size: 18px;
+  margin: 0 0 10px;
+}
+
+.work-text {
+  font-size: 13px;
+  line-height: 1.8;
+  margin-bottom: 10px;
+}
+
+.work-points {
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 0 0 14px;
+  padding-left: 0;
+  list-style: none;
+}
+
+/* Services */
+.service-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.service-item {
+  padding: 18px 16px 20px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.94);
+  box-shadow: 0 10px 28px rgba(157, 92, 39, 0.16);
+}
+
+.service-title {
+  font-size: 16px;
+  margin: 0 0 6px;
+}
+
+.service-price {
+  font-size: 13px;
+  color: #b15c28;
+  margin: 0 0 8px;
+}
+
+.service-text {
+  font-size: 13px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* Contact */
+.contact-links {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.contact-btn {
+  display: block;
+  text-align: center;
+  text-decoration: none;
+  padding: 12px 16px;
+  border-radius: 999px;
+  font-size: 14px;
+  background: #ffffff;
+  border: 1px solid rgba(184, 111, 51, 0.35);
+  color: #b45f29;
+  box-shadow: 0 10px 26px rgba(184, 111, 51, 0.25);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.contact-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(184, 111, 51, 0.35);
+}
+
+/* フッター */
+.footer {
+  text-align: center;
+  font-size: 11px;
+  padding: 24px 0 32px;
+  color: rgba(70, 45, 30, 0.7);
+}
+
+/* =========================
+   スマホ表示用（レスポンシブ）
+   ========================= */
+   @media (max-width: 768px) {
+    /* 全体の余白を少しキュッと */
+    .section,
+    .hero {
+      padding: 40px 16px;
+    }
+  
+    .hero {
+      padding-top: 56px;
+      padding-bottom: 48px;
+    }
+  
+    /* ヒーローエリアの文字サイズ調整 */
+    .hero-title {
+      font-size: 22px;
+      line-height: 1.6;
+    }
+  
+    .hero-sub {
+      font-size: 13px;
+      line-height: 1.9;
+      padding: 0 8px;
+    }
+  
+    .hero-label {
+      font-size: 12px;
+    }
+  
+    /* ボタンは余白広め＆縦積み寄りに */
+    .hero-buttons {
+      flex-direction: column;
+      gap: 8px;
+    }
+  
+    .btn {
+      width: 100%;
+      max-width: 260px;
+    }
+  
+    /* About の文字少し小さめに */
+    .section-lead,
+    .section-text,
+    .about-list {
+      font-size: 13px;
+    }
+  
+    /* Works / Services カードは1列で */
+    .work-grid,
+    .service-list {
+      grid-template-columns: 1fr;
+    }
+  
+    .work-card,
+    .service-item {
+      padding: 16px 14px 18px;
+    }
+  
+    .work-title,
+    .service-title {
+      font-size: 16px;
+    }
+  
+    .work-text,
+    .work-points,
+    .service-text {
+      font-size: 13px;
+    }
+  
+    /* Contactボタンも幅広めに */
+    .contact-links {
+      gap: 8px;
+    }
+  
+    .contact-btn {
+      font-size: 13px;
+      padding: 11px 14px;
+    }
+  }
+  
