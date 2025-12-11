@@ -348,4 +348,15 @@ body {
       padding: 11px 14px;
     }
   }
+  .hero-icon-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    display: block;
+    margin: 0 auto;
+    object-fit: contain;       /* 画像を全部見せる */
+    background-color: #f7cda0; /* 背景と近い色で丸く見せる */
+    padding: 8px;              /* すこし余白をつける */
+  }
   
+    
